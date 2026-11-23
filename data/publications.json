@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-16T13:35:48",
- "since": "2025-11-16",
+ "generated": "2026-11-23T15:55:15",
+ "since": "2025-11-23",
  "faculty": [
   "Ross Buchan",
   "Gail Burd",
@@ -128,13 +128,13 @@
   ]
  },
  "counts": {
-  "Ross Buchan": 0,
+  "Ross Buchan": 1,
   "Gail Burd": 0,
   "Andrew Capaldi": 1,
   "Stephanie Capaldi": 0,
   "Pascale Charest": 0,
   "Carol Dieckmann": 1,
-  "Solange Duhamel": 6,
+  "Solange Duhamel": 7,
   "Lisa Elfring": 0,
   "Corin Gray": 0,
   "Ryan Gutenkunst": 2,
@@ -142,14 +142,14 @@
   "Nancy Horton": 2,
   "Nicole Leitner": 0,
   "Keith Maggert": 1,
-  "Claire McWhite": 9,
+  "Claire McWhite": 8,
   "Lisa Nagy": 0,
-  "Megha Padi": 4,
+  "Megha Padi": 5,
   "Andrew Paek": 1,
   "Chad Park": 0,
   "Angel Pimentel": 0,
   "Lisa Rezende": 0,
-  "Ingmar Riedel-Kruse": 9,
+  "Ingmar Riedel-Kruse": 10,
   "Joyce Schroeder": 0,
   "Daryn Stover": 0,
   "Abhinav Sur": 4,
@@ -160,6 +160,151 @@
  },
  "errors": [],
  "publications": [
+  {
+   "id": "W7237331689",
+   "title": "Multi-omics analysis of the salivary gland radiation damage response reveals circadian rhythm alterations during chronic damage",
+   "date": "2026-11-21",
+   "year": 2026,
+   "type": "article",
+   "journal": "Molecular Medicine",
+   "source_type": "journal",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "https://doi.org/10.1186/s10020-026-01689-w",
+   "url": "https://doi.org/10.1186/s10020-026-01689-w",
+   "is_oa": true,
+   "oa_url": "https://doi.org/10.1186/s10020-026-01689-w",
+   "citations": 0,
+   "authors": [
+    {
+     "id": "A5033909972",
+     "name": "Lauren G. Buss"
+    },
+    {
+     "id": "A5014141578",
+     "name": "Rudramani Pokhrel"
+    },
+    {
+     "id": "A5066799480",
+     "name": "Brenna A. Rheinheimer"
+    },
+    {
+     "id": "A5004434437",
+     "name": "Diogo de Oliveira Pess\u00f4a"
+    },
+    {
+     "id": "A5070270181",
+     "name": "Kirsten H. Limesand"
+    },
+    {
+     "id": "A5110947107",
+     "name": "Megha Padi"
+    },
+    {
+     "id": "A5109430119",
+     "name": "Justin M. Snider"
+    }
+   ],
+   "faculty": [
+    "Megha Padi"
+   ],
+   "has_preprint": false
+  },
+  {
+   "id": "W7237104989",
+   "title": "Modeling Aerobic-Anaerobic Microbial Electrolysis Cells for Multi-step Methane Conversion",
+   "date": "2026-11-20",
+   "year": 2026,
+   "type": "preprint",
+   "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "source_type": "repository",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "https://doi.org/10.64898/2026.11.18.767373",
+   "url": "https://doi.org/10.64898/2026.11.18.767373",
+   "is_oa": true,
+   "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/11/20/2026.11.18.767373.full.pdf",
+   "citations": 0,
+   "authors": [
+    {
+     "id": "A5096609409",
+     "name": "Spencer Brady Gales"
+    },
+    {
+     "id": "A5085750743",
+     "name": "Ethan Howley"
+    },
+    {
+     "id": "A5031855893",
+     "name": "Reyes Sierra\u2010\u00c1lvarez"
+    },
+    {
+     "id": "A5135712631",
+     "name": "Joel Cuello"
+    },
+    {
+     "id": "A5152319774",
+     "name": "Thomas K. Wood"
+    },
+    {
+     "id": "A5019814011",
+     "name": "Ingmar Hans Riedel-Kruse"
+    }
+   ],
+   "faculty": [
+    "Ingmar Riedel-Kruse"
+   ],
+   "has_preprint": false
+  },
+  {
+   "id": "W7234137212",
+   "title": "Phosphorus limitation shifts cellular phosphorus allocation toward polyphosphate by depleting other phosphorus pools in Synechococcus",
+   "date": "2026-11-16",
+   "year": 2026,
+   "type": "article",
+   "journal": "The ISME Journal",
+   "source_type": "journal",
+   "volume": "",
+   "issue": "",
+   "pages": "wrag285",
+   "doi": "https://doi.org/10.1093/ismejo/wrag285",
+   "url": "https://doi.org/10.1093/ismejo/wrag285",
+   "is_oa": true,
+   "oa_url": "https://doi.org/10.1093/ismejo/wrag285",
+   "citations": 0,
+   "authors": [
+    {
+     "id": "A5047051628",
+     "name": "Alba Filella"
+    },
+    {
+     "id": "A5158884378",
+     "name": "Mariona Segura-Noguera"
+    },
+    {
+     "id": "A5057114640",
+     "name": "Adriana Gomez-Buckley"
+    },
+    {
+     "id": "A5065178995",
+     "name": "Paul Carini"
+    },
+    {
+     "id": "A5162182414",
+     "name": "Julia Diaz"
+    },
+    {
+     "id": "A5059742751",
+     "name": "Solange Duhamel"
+    }
+   ],
+   "faculty": [
+    "Solange Duhamel"
+   ],
+   "has_preprint": false
+  },
   {
    "id": "W7222358990",
    "title": "Stacking Up: The Expanding Catalog of Filament-Forming Enzymes",
@@ -585,7 +730,7 @@
     },
     {
      "id": "A5048891153",
-     "name": "Gert L. Van Dijken A"
+     "name": "Gert L. van Dijken"
     },
     {
      "id": "A5106448309",
@@ -624,7 +769,7 @@
    "url": "https://doi.org/10.1016/j.cej.2026.182219",
    "is_oa": false,
    "oa_url": "",
-   "citations": 1,
+   "citations": 2,
    "authors": [
     {
      "id": "A5075484521",
@@ -683,7 +828,7 @@
    "url": "https://doi.org/10.1016/j.actbio.2026.08.044",
    "is_oa": true,
    "oa_url": "https://doi.org/10.1016/j.actbio.2026.08.044",
-   "citations": 0,
+   "citations": 1,
    "authors": [
     {
      "id": "A5078164642",
@@ -721,7 +866,7 @@
    "date": "2026-08-27",
    "year": 2026,
    "type": "preprint",
-   "journal": "PubMed",
+   "journal": "arXiv (Cornell University)",
    "source_type": "repository",
    "volume": "",
    "issue": "",
@@ -790,7 +935,7 @@
    "title": "A conserved Notch\u2013Meis1\u2013Pbx cascade specifies secretory progenitors into spatially diverse intestinal best4 + cells",
    "date": "2026-08-07",
    "year": 2026,
-   "type": "preprint",
+   "type": "article",
    "journal": "Genes & Development",
    "source_type": "journal",
    "volume": "40",
@@ -870,7 +1015,7 @@
    "doi": "https://doi.org/10.64898/2026.07.31.742068",
    "url": "https://doi.org/10.64898/2026.07.31.742068",
    "is_oa": true,
-   "oa_url": "https://doi.org/10.64898/2026.07.31.742068",
+   "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/07/31/2026.07.31.742068.full.pdf",
    "citations": 0,
    "authors": [
     {
@@ -945,7 +1090,7 @@
    "source_type": "journal",
    "volume": "13",
    "issue": "1",
-   "pages": "",
+   "pages": "1549",
    "doi": "https://doi.org/10.1038/s41597-026-07868-y",
    "url": "https://doi.org/10.1038/s41597-026-07868-y",
    "is_oa": true,
@@ -980,7 +1125,7 @@
    "source_type": "journal",
    "volume": "234",
    "issue": "1",
-   "pages": "",
+   "pages": "iyag183",
    "doi": "https://doi.org/10.1093/genetics/iyag183",
    "url": "https://doi.org/10.1093/genetics/iyag183",
    "is_oa": true,
@@ -1108,6 +1253,49 @@
    "has_preprint": false
   },
   {
+   "id": "W7164486307",
+   "title": "Methanogenic Ethanol Production from Acetate",
+   "date": "2026-07-07",
+   "year": 2026,
+   "type": "preprint",
+   "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "source_type": "repository",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "https://doi.org/10.64898/2026.07.07.736952",
+   "url": "https://doi.org/10.64898/2026.07.07.736952",
+   "is_oa": true,
+   "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/07/07/2026.07.07.736952.full.pdf",
+   "citations": 1,
+   "authors": [
+    {
+     "id": "A5040539007",
+     "name": "Ruchira Mitra"
+    },
+    {
+     "id": "A5135759710",
+     "name": "Hyeon-Ji Hwang"
+    },
+    {
+     "id": "A5135731565",
+     "name": "Yunjeong Choi"
+    },
+    {
+     "id": "A5019814011",
+     "name": "Ingmar Hans Riedel-Kruse"
+    },
+    {
+     "id": "A5082173877",
+     "name": "Thomas Keith Wood"
+    }
+   ],
+   "faculty": [
+    "Ingmar Riedel-Kruse"
+   ],
+   "has_preprint": false
+  },
+  {
    "id": "W7167095407",
    "title": "Reversible reorientation of the helimagnetic q-director in a cubic chiral magnet by electric-current polarity",
    "date": "2026-07-01",
@@ -1117,12 +1305,12 @@
    "source_type": "journal",
    "volume": "7",
    "issue": "1",
-   "pages": "",
+   "pages": "158",
    "doi": "https://doi.org/10.1038/s43246-026-01211-z",
    "url": "https://doi.org/10.1038/s43246-026-01211-z",
    "is_oa": true,
    "oa_url": "https://www.nature.com/articles/s43246-026-01211-z.pdf",
-   "citations": 0,
+   "citations": 1,
    "authors": [
     {
      "id": "A5102542918",
@@ -1255,7 +1443,7 @@
    "url": "https://doi.org/10.64898/2026.06.26.734734",
    "is_oa": true,
    "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/06/27/2026.06.26.734734.full.pdf",
-   "citations": 1,
+   "citations": 3,
    "authors": [
     {
      "id": "A5075484521",
@@ -1495,7 +1683,7 @@
    "url": "https://doi.org/10.1016/j.celrep.2026.117422",
    "is_oa": true,
    "oa_url": "https://doi.org/10.1016/j.celrep.2026.117422",
-   "citations": 1,
+   "citations": 2,
    "authors": [
     {
      "id": "A5101876891",
@@ -1645,7 +1833,7 @@
    "url": "https://doi.org/10.1016/j.xgen.2026.101254",
    "is_oa": true,
    "oa_url": "https://doi.org/10.1016/j.xgen.2026.101254",
-   "citations": 7,
+   "citations": 8,
    "authors": [
     {
      "id": "A5037690893",
@@ -1727,12 +1915,12 @@
    "source_type": "journal",
    "volume": "7",
    "issue": "1",
-   "pages": "",
+   "pages": "599",
    "doi": "https://doi.org/10.1038/s43247-026-03601-0",
    "url": "https://doi.org/10.1038/s43247-026-03601-0",
    "is_oa": true,
    "oa_url": "https://www.nature.com/articles/s43247-026-03601-0_reference.pdf",
-   "citations": 4,
+   "citations": 6,
    "authors": [
     {
      "id": "A5040539007",
@@ -1978,7 +2166,7 @@
    "source_type": "journal",
    "volume": "13",
    "issue": "1",
-   "pages": "",
+   "pages": "22",
    "doi": "https://doi.org/10.1186/s40594-026-00608-z",
    "url": "https://doi.org/10.1186/s40594-026-00608-z",
    "is_oa": true,
@@ -2162,19 +2350,19 @@
    "source_type": "journal",
    "volume": "18",
    "issue": "3",
-   "pages": "",
+   "pages": "evag041",
    "doi": "https://doi.org/10.1093/gbe/evag041",
    "url": "https://doi.org/10.1093/gbe/evag041",
    "is_oa": true,
    "oa_url": "https://doi.org/10.1093/gbe/evag041",
-   "citations": 3,
+   "citations": 4,
    "authors": [
     {
      "id": "A5013315931",
      "name": "Billie E. Davies"
     },
     {
-     "id": "",
+     "id": "A5061597930",
      "name": "Paul Gonzalez"
     },
     {
@@ -2484,45 +2672,53 @@
    "has_preprint": false
   },
   {
-   "id": "W7164486307",
-   "title": "Methanogenic Ethanol Production from Acetate",
-   "date": "2026-01-01",
+   "id": "W7118804795",
+   "title": "Rsp5/NEDD4 and ESCRT regulate TDP-43 toxicity and turnover via an endolysosomal clearance mechanism",
+   "date": "2026-01-07",
    "year": 2026,
-   "type": "preprint",
-   "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
-   "source_type": "repository",
-   "volume": "",
-   "issue": "",
+   "type": "article",
+   "journal": "The Journal of Cell Biology",
+   "source_type": "journal",
+   "volume": "225",
+   "issue": "2",
    "pages": "",
-   "doi": "https://doi.org/10.64898/2026.07.07.736952",
-   "url": "https://doi.org/10.64898/2026.07.07.736952",
+   "doi": "https://doi.org/10.1083/jcb.202212064",
+   "url": "https://doi.org/10.1083/jcb.202212064",
    "is_oa": true,
-   "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/07/07/2026.07.07.736952.full.pdf",
-   "citations": 0,
+   "oa_url": "https://rupress.org/jcb/article-pdf/225/2/e202212064/2023643/jcb_202212064.pdf",
+   "citations": 7,
    "authors": [
     {
-     "id": "A5040539007",
-     "name": "Ruchira Mitra"
+     "id": "A5065382562",
+     "name": "Aaron T. Byrd"
     },
     {
-     "id": "A5135759710",
-     "name": "Hyeon-Ji Hwang"
+     "id": "A5066847122",
+     "name": "Lucas J. Marmorale"
     },
     {
-     "id": "A5135731565",
-     "name": "Yunjeong Choi"
+     "id": "A5030329380",
+     "name": "Sophia Marcinowski"
     },
     {
-     "id": "A5019814011",
-     "name": "Ingmar Hans Riedel-Kruse"
+     "id": "A5104152258",
+     "name": "Megan M. Dykstra"
     },
     {
-     "id": "A5082173877",
-     "name": "Thomas Keith Wood"
+     "id": "A5071146433",
+     "name": "Vanessa Addison"
+    },
+    {
+     "id": "A5069883153",
+     "name": "Sami J. Barmada"
+    },
+    {
+     "id": "A5021452315",
+     "name": "J. Ross Buchan"
     }
    ],
    "faculty": [
-    "Ingmar Riedel-Kruse"
+    "Ross Buchan"
    ],
    "has_preprint": false
   },
@@ -2788,7 +2984,7 @@
    "source_type": "journal",
    "volume": "9",
    "issue": "Supplement_2",
-   "pages": "",
+   "pages": "igaf122.1852",
    "doi": "https://doi.org/10.1093/geroni/igaf122.1852",
    "url": "https://doi.org/10.1093/geroni/igaf122.1852",
    "is_oa": true,
@@ -2820,7 +3016,7 @@
    "url": "https://doi.org/10.1038/s41467-025-66907-1",
    "is_oa": true,
    "oa_url": "https://doi.org/10.1038/s41467-025-66907-1",
-   "citations": 2,
+   "citations": 3,
    "authors": [
     {
      "id": "",
@@ -2894,7 +3090,7 @@
    "url": "https://doi.org/10.1038/s42003-025-09044-1",
    "is_oa": true,
    "oa_url": "https://www.nature.com/articles/s42003-025-09044-1.pdf",
-   "citations": 4,
+   "citations": 5,
    "authors": [
     {
      "id": "A5036893351",
@@ -2915,41 +3111,6 @@
    ],
    "faculty": [
     "Solange Duhamel"
-   ],
-   "has_preprint": false
-  },
-  {
-   "id": "W4416535529",
-   "title": "Evaluating Pretrained Protein Language Model Embeddings as Proxies for Functional Similarity",
-   "date": "2025-11-22",
-   "year": 2025,
-   "type": "article",
-   "journal": "Journal of Molecular Evolution",
-   "source_type": "journal",
-   "volume": "93",
-   "issue": "6",
-   "pages": "765-776",
-   "doi": "https://doi.org/10.1007/s00239-025-10282-4",
-   "url": "https://doi.org/10.1007/s00239-025-10282-4",
-   "is_oa": true,
-   "oa_url": "https://link.springer.com/content/pdf/10.1007/s00239-025-10282-4.pdf",
-   "citations": 13,
-   "authors": [
-    {
-     "id": "",
-     "name": "Robert Shaw"
-    },
-    {
-     "id": "A5019784513",
-     "name": "Samuel D. Love"
-    },
-    {
-     "id": "A5041221517",
-     "name": "Claire D. McWhite"
-    }
-   ],
-   "faculty": [
-    "Claire McWhite"
    ],
    "has_preprint": false
   }
