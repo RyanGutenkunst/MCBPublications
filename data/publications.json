@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-23T15:55:15",
- "since": "2025-11-23",
+ "generated": "2026-11-30T16:50:58",
+ "since": "2025-11-30",
  "faculty": [
   "Ross Buchan",
   "Gail Burd",
@@ -130,36 +130,67 @@
  "counts": {
   "Ross Buchan": 1,
   "Gail Burd": 0,
-  "Andrew Capaldi": 1,
+  "Andrew Capaldi": 0,
   "Stephanie Capaldi": 0,
   "Pascale Charest": 0,
   "Carol Dieckmann": 1,
-  "Solange Duhamel": 7,
+  "Solange Duhamel": 6,
   "Lisa Elfring": 0,
   "Corin Gray": 0,
   "Ryan Gutenkunst": 2,
-  "Susan Hester": 1,
+  "Susan Hester": 0,
   "Nancy Horton": 2,
   "Nicole Leitner": 0,
-  "Keith Maggert": 1,
-  "Claire McWhite": 8,
+  "Keith Maggert": 2,
+  "Claire McWhite": 7,
   "Lisa Nagy": 0,
-  "Megha Padi": 5,
+  "Megha Padi": 4,
   "Andrew Paek": 1,
   "Chad Park": 0,
   "Angel Pimentel": 0,
-  "Lisa Rezende": 0,
+  "Lisa Rezende": 1,
   "Ingmar Riedel-Kruse": 10,
   "Joyce Schroeder": 0,
   "Daryn Stover": 0,
   "Abhinav Sur": 4,
-  "George Sutphin": 3,
+  "George Sutphin": 2,
   "Frans Tax": 1,
   "Ted Weinert": 0,
-  "Guang Yao": 4
+  "Guang Yao": 6
  },
  "errors": [],
  "publications": [
+  {
+   "id": "W7239793051",
+   "title": "RecQ Helicases Safeguard Ribosomal DNA Stability: Mechanisms and Implications for Genome Maintenance",
+   "date": "2026-11-25",
+   "year": 2026,
+   "type": "article",
+   "journal": "Genes",
+   "source_type": "journal",
+   "volume": "17",
+   "issue": "12",
+   "pages": "1511-1511",
+   "doi": "https://doi.org/10.3390/genes17121511",
+   "url": "https://doi.org/10.3390/genes17121511",
+   "is_oa": true,
+   "oa_url": "https://doi.org/10.3390/genes17121511",
+   "citations": 0,
+   "authors": [
+    {
+     "id": "A5164238687",
+     "name": "Ergul Susamci"
+    },
+    {
+     "id": "A5083613320",
+     "name": "Keith A. Maggert"
+    }
+   ],
+   "faculty": [
+    "Keith Maggert"
+   ],
+   "has_preprint": false
+  },
   {
    "id": "W7237331689",
    "title": "Multi-omics analysis of the salivary gland radiation damage response reveals circadian rhythm alterations during chronic damage",
@@ -198,7 +229,7 @@
      "name": "Kirsten H. Limesand"
     },
     {
-     "id": "A5110947107",
+     "id": "A5057903275",
      "name": "Megha Padi"
     },
     {
@@ -233,7 +264,7 @@
      "name": "Spencer Brady Gales"
     },
     {
-     "id": "A5085750743",
+     "id": "A5008346992",
      "name": "Ethan Howley"
     },
     {
@@ -246,7 +277,7 @@
     },
     {
      "id": "A5152319774",
-     "name": "Thomas K. Wood"
+     "name": "Thomas Keith Wood"
     },
     {
      "id": "A5019814011",
@@ -288,12 +319,12 @@
      "name": "Adriana Gomez-Buckley"
     },
     {
-     "id": "A5065178995",
+     "id": "A5046037246",
      "name": "Paul Carini"
     },
     {
-     "id": "A5162182414",
-     "name": "Julia Diaz"
+     "id": "A5000455929",
+     "name": "Julia M. Diaz"
     },
     {
      "id": "A5059742751",
@@ -302,6 +333,57 @@
    ],
    "faculty": [
     "Solange Duhamel"
+   ],
+   "has_preprint": false
+  },
+  {
+   "id": "W7166586959",
+   "title": "Engineering methyl-coenzyme M reductase for enhanced methane and carbon dioxide capture through biofilm growth",
+   "date": "2026-11-01",
+   "year": 2026,
+   "type": "review",
+   "journal": "Trends in biotechnology",
+   "source_type": "journal",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "https://doi.org/10.1016/j.tibtech.2026.11.002",
+   "url": "https://doi.org/10.1016/j.tibtech.2026.11.002",
+   "is_oa": true,
+   "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/06/27/2026.06.26.734734.full.pdf",
+   "citations": 3,
+   "authors": [
+    {
+     "id": "A5075484521",
+     "name": "Hyeon\u2010Ji Hwang"
+    },
+    {
+     "id": "A5139577750",
+     "name": "Mrugesh Parasa"
+    },
+    {
+     "id": "A5040539007",
+     "name": "Ruchira Mitra"
+    },
+    {
+     "id": "A5024219837",
+     "name": "Rodolfo Garc\u00eda\u2010Contreras"
+    },
+    {
+     "id": "A5054450703",
+     "name": "Vanesa Angarita-Zapata"
+    },
+    {
+     "id": "A5019814011",
+     "name": "Ingmar Hans Riedel-Kruse"
+    },
+    {
+     "id": "A5082173877",
+     "name": "Thomas Keith Wood"
+    }
+   ],
+   "faculty": [
+    "Ingmar Riedel-Kruse"
    ],
    "has_preprint": false
   },
@@ -397,7 +479,7 @@
      "name": "Jamee C. Adams"
     },
     {
-     "id": "A5154330757",
+     "id": "A5011680071",
      "name": "H\u00e9l\u00e8ne Agogu\u00e9"
     },
     {
@@ -421,8 +503,8 @@
      "name": "William M. Balch"
     },
     {
-     "id": "A5156048517",
-     "name": "Nicholas R. Bates"
+     "id": "A5041217929",
+     "name": "Nicholas Robert Bates"
     },
     {
      "id": "A5087545421",
@@ -433,11 +515,11 @@
      "name": "Alexander Boris Bochdansky"
     },
     {
-     "id": "A5156211466",
+     "id": "A5083944985",
      "name": "Sophie Bonnet"
     },
     {
-     "id": "A5156313520",
+     "id": "A5010141745",
      "name": "Yann Bozec"
     },
     {
@@ -497,8 +579,8 @@
      "name": "Andrea J. Fassbender"
     },
     {
-     "id": "A5146756117",
-     "name": "Catherine Garcia"
+     "id": "A5091010082",
+     "name": "Catherine A. Garcia"
     },
     {
      "id": "A5093231942",
@@ -525,7 +607,7 @@
      "name": "Emilie Grossteffan"
     },
     {
-     "id": "A5155635578",
+     "id": "A5075070982",
      "name": "C\u00e9cile Guieu"
     },
     {
@@ -549,7 +631,7 @@
      "name": "Andrew R. Juhl"
     },
     {
-     "id": "A5156122674",
+     "id": "A5050834581",
      "name": "David M. Karl"
     },
     {
@@ -585,7 +667,7 @@
      "name": "Beno\u00eet Lebreton"
     },
     {
-     "id": "A5155855700",
+     "id": "A5012155018",
      "name": "C\u00e9dric Leroux"
     },
     {
@@ -717,8 +799,8 @@
      "name": "\u00c9mmanuelle Sultan"
     },
     {
-     "id": "A5156128673",
-     "name": "Maria Tzortziou"
+     "id": "A5041269771",
+     "name": "Maria A. Tzortziou"
     },
     {
      "id": "A5077254525",
@@ -737,7 +819,7 @@
      "name": "Vincent Vantrepotte"
     },
     {
-     "id": "A5147470505",
+     "id": "A5001047811",
      "name": "Francesca Vidussi"
     },
     {
@@ -769,7 +851,7 @@
    "url": "https://doi.org/10.1016/j.cej.2026.182219",
    "is_oa": false,
    "oa_url": "",
-   "citations": 2,
+   "citations": 3,
    "authors": [
     {
      "id": "A5075484521",
@@ -866,7 +948,7 @@
    "date": "2026-08-27",
    "year": 2026,
    "type": "preprint",
-   "journal": "arXiv (Cornell University)",
+   "journal": "arXiv",
    "source_type": "repository",
    "volume": "",
    "issue": "",
@@ -976,8 +1058,8 @@
      "name": "Yalan Wu"
     },
     {
-     "id": "A5112954447",
-     "name": "LIEZHEN FU"
+     "id": "A5102505053",
+     "name": "Liezhen Fu"
     },
     {
      "id": "A5038200182",
@@ -1047,8 +1129,8 @@
      "name": "Ryan S. Jakubek"
     },
     {
-     "id": "A5144169319",
-     "name": "Eric Ellison"
+     "id": "A5063645410",
+     "name": "Eric T. Ellison"
     },
     {
      "id": "A5019579681",
@@ -1129,7 +1211,7 @@
    "doi": "https://doi.org/10.1093/genetics/iyag183",
    "url": "https://doi.org/10.1093/genetics/iyag183",
    "is_oa": true,
-   "oa_url": "https://doi.org/10.64898/2026.05.22.727268",
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13535224/",
    "citations": 0,
    "authors": [
     {
@@ -1227,8 +1309,8 @@
      "name": "Zelin Shan"
     },
     {
-     "id": "A5046727934",
-     "name": "Noura I. Darwish"
+     "id": "A5087279194",
+     "name": "Noura Darwish"
     },
     {
      "id": "A5096363333",
@@ -1274,8 +1356,8 @@
      "name": "Ruchira Mitra"
     },
     {
-     "id": "A5135759710",
-     "name": "Hyeon-Ji Hwang"
+     "id": "A5075484521",
+     "name": "Hyeon\u2010Ji Hwang"
     },
     {
      "id": "A5135731565",
@@ -1425,57 +1507,6 @@
    ],
    "faculty": [
     "Megha Padi"
-   ],
-   "has_preprint": false
-  },
-  {
-   "id": "W7166586959",
-   "title": "Engineering Methyl-Coenzyme M Reductase for Enhanced Methane and Carbon Dioxide Capture through Biofilm Growth",
-   "date": "2026-06-27",
-   "year": 2026,
-   "type": "preprint",
-   "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
-   "source_type": "repository",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "https://doi.org/10.64898/2026.06.26.734734",
-   "url": "https://doi.org/10.64898/2026.06.26.734734",
-   "is_oa": true,
-   "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/06/27/2026.06.26.734734.full.pdf",
-   "citations": 3,
-   "authors": [
-    {
-     "id": "A5075484521",
-     "name": "Hyeon\u2010Ji Hwang"
-    },
-    {
-     "id": "A5139577750",
-     "name": "Mrugesh Parasa"
-    },
-    {
-     "id": "A5040539007",
-     "name": "Ruchira Mitra"
-    },
-    {
-     "id": "A5024219837",
-     "name": "Rodolfo Garc\u00eda\u2010Contreras"
-    },
-    {
-     "id": "A5054450703",
-     "name": "Vanesa Angarita-Zapata"
-    },
-    {
-     "id": "A5019814011",
-     "name": "Ingmar Hans Riedel-Kruse"
-    },
-    {
-     "id": "A5082173877",
-     "name": "Thomas Keith Wood"
-    }
-   ],
-   "faculty": [
-    "Ingmar Riedel-Kruse"
    ],
    "has_preprint": false
   },
@@ -1744,77 +1775,37 @@
    "has_preprint": false
   },
   {
-   "id": "W7162666108",
-   "title": "High-throughput phenotypic profiling of patient-derived colon cancer organoids to reveal a chemoresistant, AKT-driven tumor subpopulation and treatment strategy.",
-   "date": "2026-05-28",
+   "id": "W7162806560",
+   "title": "Recent advances in characterizing the immune microenvironment and biomarkers of endometrial carcinoma",
+   "date": "2026-05-29",
    "year": 2026,
-   "type": "article",
-   "journal": "Journal of Clinical Oncology",
+   "type": "review",
+   "journal": "Frontiers in Immunology",
    "source_type": "journal",
-   "volume": "44",
-   "issue": "16_suppl",
-   "pages": "",
-   "doi": "https://doi.org/10.1200/jco.2026.44.16_suppl.e15073",
-   "url": "https://doi.org/10.1200/jco.2026.44.16_suppl.e15073",
-   "is_oa": false,
-   "oa_url": "",
+   "volume": "17",
+   "issue": "",
+   "pages": "1779211-1779211",
+   "doi": "https://doi.org/10.3389/fimmu.2026.1779211",
+   "url": "https://doi.org/10.3389/fimmu.2026.1779211",
+   "is_oa": true,
+   "oa_url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1779211/pdf",
    "citations": 0,
    "authors": [
     {
-     "id": "A5002977060",
-     "name": "Julia M. Morris"
+     "id": "A5137364439",
+     "name": "Jianhong Ma"
     },
     {
-     "id": "A5137265481",
-     "name": "Pearl Wichaidit"
+     "id": "A5041753886",
+     "name": "Guang Yao"
     },
     {
-     "id": "A5113540385",
-     "name": "Katharine Johnson"
-    },
-    {
-     "id": "A5133026303",
-     "name": "Lauren Riede"
-    },
-    {
-     "id": "A5025451190",
-     "name": "Reeba P. Varghese"
-    },
-    {
-     "id": "A5003280685",
-     "name": "Dante Bellomo"
-    },
-    {
-     "id": "A5009827064",
-     "name": "Bar\u0131\u015f Kerimo\u011flu"
-    },
-    {
-     "id": "A5073772553",
-     "name": "Mary K. Yagle"
-    },
-    {
-     "id": "A5057903275",
-     "name": "Megha Padi"
-    },
-    {
-     "id": "A5068793498",
-     "name": "Kelvin W. Pond"
-    },
-    {
-     "id": "A5054189237",
-     "name": "Nathan A. Ellis"
-    },
-    {
-     "id": "A5025510544",
-     "name": "Aaron James Scott"
-    },
-    {
-     "id": "A5041069157",
-     "name": "Curtis A. Thorne"
+     "id": "A5137374250",
+     "name": "Wei Wang"
     }
    ],
    "faculty": [
-    "Megha Padi"
+    "Guang Yao"
    ],
    "has_preprint": false
   },
@@ -1931,8 +1922,8 @@
      "name": "Yunjeong Choi"
     },
     {
-     "id": "A5135759710",
-     "name": "Hyeon-Ji Hwang"
+     "id": "A5075484521",
+     "name": "Hyeon\u2010Ji Hwang"
     },
     {
      "id": "A5024219837",
@@ -2072,7 +2063,7 @@
      "name": "Rachael M. Cox"
     },
     {
-     "id": "A5112010428",
+     "id": "A5061677376",
      "name": "Blake Borgeson"
     },
     {
@@ -2157,45 +2148,6 @@
    "has_preprint": false
   },
   {
-   "id": "W7150025507",
-   "title": "Epistemic agency in introductory biology: a blind-selection study reveals curricular influences on science integration processes",
-   "date": "2026-04-05",
-   "year": 2026,
-   "type": "article",
-   "journal": "International Journal of STEM Education",
-   "source_type": "journal",
-   "volume": "13",
-   "issue": "1",
-   "pages": "22",
-   "doi": "https://doi.org/10.1186/s40594-026-00608-z",
-   "url": "https://doi.org/10.1186/s40594-026-00608-z",
-   "is_oa": true,
-   "oa_url": "https://doi.org/10.1186/s40594-026-00608-z",
-   "citations": 1,
-   "authors": [
-    {
-     "id": "A5132979482",
-     "name": "Shane A. Thomas"
-    },
-    {
-     "id": "A5109261066",
-     "name": "Susan D. Hester"
-    },
-    {
-     "id": "A5132987188",
-     "name": "Shavindi U. Ediriarachchi"
-    },
-    {
-     "id": "A5034474325",
-     "name": "Molly S. Bolger"
-    }
-   ],
-   "faculty": [
-    "Susan Hester"
-   ],
-   "has_preprint": false
-  },
-  {
    "id": "W7140142701",
    "title": "5-Hydroxytryptamine 2B receptor antagonism restores ATP and reduces tubulointerstitial fibrosis in the renal cortices of aged mice",
    "date": "2026-03-23",
@@ -2208,8 +2160,8 @@
    "pages": "104321-104321",
    "doi": "https://doi.org/10.1016/j.jpet.2026.104321",
    "url": "https://doi.org/10.1016/j.jpet.2026.104321",
-   "is_oa": false,
-   "oa_url": "",
+   "is_oa": true,
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792207/",
    "citations": 1,
    "authors": [
     {
@@ -2337,6 +2289,41 @@
    ],
    "faculty": [
     "Guang Yao"
+   ],
+   "has_preprint": false
+  },
+  {
+   "id": "W7131892516",
+   "title": "Helping people navigate and make sense of cancer information: challenges and perspectives",
+   "date": "2026-02-27",
+   "year": 2026,
+   "type": "article",
+   "journal": "Future Oncology",
+   "source_type": "journal",
+   "volume": "22",
+   "issue": "6",
+   "pages": "617-623",
+   "doi": "https://doi.org/10.1080/14796694.2026.2628969",
+   "url": "https://doi.org/10.1080/14796694.2026.2628969",
+   "is_oa": true,
+   "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/14796694.2026.2628969?needAccess=true",
+   "citations": 1,
+   "authors": [
+    {
+     "id": "A5113678115",
+     "name": "Lisa F. Rezende"
+    },
+    {
+     "id": "A5099142258",
+     "name": "Gissoo DeCotiis"
+    },
+    {
+     "id": "A5021557317",
+     "name": "Eric Kumar Singhi"
+    }
+   ],
+   "faculty": [
+    "Lisa Rezende"
    ],
    "has_preprint": false
   },
@@ -2575,7 +2562,7 @@
      "name": "Zhiqian Zheng"
     },
     {
-     "id": "A5124268258",
+     "id": "A5001857810",
      "name": "Ke Ni"
     },
     {
@@ -2591,7 +2578,7 @@
      "name": "Yan Zhang"
     },
     {
-     "id": "A5103474506",
+     "id": "A5041753886",
      "name": "Guang Yao"
     },
     {
@@ -2618,7 +2605,7 @@
    "doi": "https://doi.org/10.1038/s41416-025-03323-8",
    "url": "https://doi.org/10.1038/s41416-025-03323-8",
    "is_oa": true,
-   "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2025/05/12/2025.05.10.653266.full.pdf",
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12960840/",
    "citations": 4,
    "authors": [
     {
@@ -2658,7 +2645,7 @@
      "name": "Anne E. Cress"
     },
     {
-     "id": "A5110947107",
+     "id": "A5057903275",
      "name": "Megha Padi"
     },
     {
@@ -2709,7 +2696,7 @@
      "name": "Vanessa Addison"
     },
     {
-     "id": "A5069883153",
+     "id": "A5049515782",
      "name": "Sami J. Barmada"
     },
     {
@@ -2719,6 +2706,41 @@
    ],
    "faculty": [
     "Ross Buchan"
+   ],
+   "has_preprint": false
+  },
+  {
+   "id": "W7118184577",
+   "title": "Coronary-pulmonary-bronchial artery fistula at photon-counting CT angiography",
+   "date": "2026-01-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "European Heart Journal - Case Reports",
+   "source_type": "journal",
+   "volume": "10",
+   "issue": "1",
+   "pages": "ytaf676-ytaf676",
+   "doi": "https://doi.org/10.1093/ehjcr/ytaf676",
+   "url": "https://doi.org/10.1093/ehjcr/ytaf676",
+   "is_oa": true,
+   "oa_url": "https://academic.oup.com/ehjcr/advance-article-pdf/doi/10.1093/ehjcr/ytaf676/66265738/ytaf676.pdf",
+   "citations": 0,
+   "authors": [
+    {
+     "id": "A5121955798",
+     "name": "Xiaolei Zhang"
+    },
+    {
+     "id": "A5041753886",
+     "name": "Guang Yao"
+    },
+    {
+     "id": "A5038169864",
+     "name": "Yonggao Zhang"
+    }
+   ],
+   "faculty": [
+    "Guang Yao"
    ],
    "has_preprint": false
   },
@@ -2769,7 +2791,7 @@
     },
     {
      "id": "A5112954447",
-     "name": "LIEZHEN FU"
+     "name": "Liezhen Fu"
     },
     {
      "id": "A5108127559",
@@ -2971,146 +2993,6 @@
    ],
    "faculty": [
     "Guang Yao"
-   ],
-   "has_preprint": false
-  },
-  {
-   "id": "W7118066534",
-   "title": "Targeting kynurenine metabolism in aging and age-associated disease",
-   "date": "2025-12-01",
-   "year": 2025,
-   "type": "article",
-   "journal": "Innovation in Aging",
-   "source_type": "journal",
-   "volume": "9",
-   "issue": "Supplement_2",
-   "pages": "igaf122.1852",
-   "doi": "https://doi.org/10.1093/geroni/igaf122.1852",
-   "url": "https://doi.org/10.1093/geroni/igaf122.1852",
-   "is_oa": true,
-   "oa_url": "https://academic.oup.com/innovateage/article-pdf/9/Supplement_2/igaf122.1852/66245512/igaf122.1852.pdf",
-   "citations": 1,
-   "authors": [
-    {
-     "id": "A5064932278",
-     "name": "George L. Sutphin"
-    }
-   ],
-   "faculty": [
-    "George Sutphin"
-   ],
-   "has_preprint": false
-  },
-  {
-   "id": "W4416820427",
-   "title": "Multilayered regulation of TORC1 signaling by Ait1, Gcn2, and SEAC/GATOR during nitrogen limitation and starvation",
-   "date": "2025-11-29",
-   "year": 2025,
-   "type": "article",
-   "journal": "Nature Communications",
-   "source_type": "journal",
-   "volume": "17",
-   "issue": "1",
-   "pages": "220-220",
-   "doi": "https://doi.org/10.1038/s41467-025-66907-1",
-   "url": "https://doi.org/10.1038/s41467-025-66907-1",
-   "is_oa": true,
-   "oa_url": "https://doi.org/10.1038/s41467-025-66907-1",
-   "citations": 3,
-   "authors": [
-    {
-     "id": "",
-     "name": "Cristina M. Padilla"
-    },
-    {
-     "id": "A5005885516",
-     "name": "Jeaho Lim"
-    },
-    {
-     "id": "A5087969776",
-     "name": "Austin A. Lipinski"
-    },
-    {
-     "id": "A5014904840",
-     "name": "Paul R. Langlais"
-    },
-    {
-     "id": "A5082372066",
-     "name": "Andrew P. Capaldi"
-    }
-   ],
-   "faculty": [
-    "Andrew Capaldi"
-   ],
-   "has_preprint": false
-  },
-  {
-   "id": "W4416780444",
-   "title": "Automated Protein Motif Localization using Concept Activation Vectors in Protein Language Model Embedding Space",
-   "date": "2025-11-26",
-   "year": 2025,
-   "type": "preprint",
-   "journal": "arXiv (Cornell University)",
-   "source_type": "repository",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "https://doi.org/10.48550/arxiv.2511.21614",
-   "url": "https://doi.org/10.48550/arxiv.2511.21614",
-   "is_oa": true,
-   "oa_url": "https://arxiv.org/pdf/2511.21614",
-   "citations": 0,
-   "authors": [
-    {
-     "id": "A5120078011",
-     "name": "Ahmad Shamail"
-    },
-    {
-     "id": "A5041221517",
-     "name": "Claire D. McWhite"
-    }
-   ],
-   "faculty": [
-    "Claire McWhite"
-   ],
-   "has_preprint": false
-  },
-  {
-   "id": "W4416593113",
-   "title": "Three eruptions at the Fagradalsfjall Volcano in Iceland show rapid and predictable microbial community establishment",
-   "date": "2025-11-24",
-   "year": 2025,
-   "type": "article",
-   "journal": "Communications Biology",
-   "source_type": "journal",
-   "volume": "8",
-   "issue": "1",
-   "pages": "1657-1657",
-   "doi": "https://doi.org/10.1038/s42003-025-09044-1",
-   "url": "https://doi.org/10.1038/s42003-025-09044-1",
-   "is_oa": true,
-   "oa_url": "https://www.nature.com/articles/s42003-025-09044-1.pdf",
-   "citations": 5,
-   "authors": [
-    {
-     "id": "A5036893351",
-     "name": "Nathan Hadland"
-    },
-    {
-     "id": "A5018937468",
-     "name": "Christopher W. Hamilton"
-    },
-    {
-     "id": "A5083109418",
-     "name": "Sn\u00e6d\u00eds H. Bj\u00f6rnsd\u00f3ttir"
-    },
-    {
-     "id": "A5059742751",
-     "name": "Solange Duhamel"
-    }
-   ],
-   "faculty": [
-    "Solange Duhamel"
    ],
    "has_preprint": false
   }
