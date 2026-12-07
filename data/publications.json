@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T16:50:58",
- "since": "2025-11-30",
+ "generated": "2026-12-07T16:55:29",
+ "since": "2025-12-07",
  "faculty": [
   "Ross Buchan",
   "Gail Burd",
@@ -142,7 +142,7 @@
   "Nancy Horton": 2,
   "Nicole Leitner": 0,
   "Keith Maggert": 2,
-  "Claire McWhite": 7,
+  "Claire McWhite": 8,
   "Lisa Nagy": 0,
   "Megha Padi": 4,
   "Andrew Paek": 1,
@@ -152,11 +152,11 @@
   "Ingmar Riedel-Kruse": 10,
   "Joyce Schroeder": 0,
   "Daryn Stover": 0,
-  "Abhinav Sur": 4,
+  "Abhinav Sur": 3,
   "George Sutphin": 2,
   "Frans Tax": 1,
   "Ted Weinert": 0,
-  "Guang Yao": 6
+  "Guang Yao": 5
  },
  "errors": [],
  "publications": [
@@ -170,7 +170,7 @@
    "source_type": "journal",
    "volume": "17",
    "issue": "12",
-   "pages": "1511-1511",
+   "pages": "1511",
    "doi": "https://doi.org/10.3390/genes17121511",
    "url": "https://doi.org/10.3390/genes17121511",
    "is_oa": true,
@@ -1223,7 +1223,7 @@
      "name": "Mengmeng Liu"
     },
     {
-     "id": "",
+     "id": "A5100375317",
      "name": "Xiao Li"
     },
     {
@@ -1541,7 +1541,7 @@
     },
     {
      "id": "A5060530515",
-     "name": "Alysia Hughes"
+     "name": "Alysia N. Hughes"
     },
     {
      "id": "A5019353974",
@@ -2609,7 +2609,7 @@
    "citations": 4,
    "authors": [
     {
-     "id": "A5025975072",
+     "id": "A5114803384",
      "name": "Jiawen Yang"
     },
     {
@@ -2816,6 +2816,37 @@
    "has_preprint": false
   },
   {
+   "id": "W7115593562",
+   "title": "A General Algorithm for Detecting Higher-Order Interactions via Random Sequential Additions",
+   "date": "2025-12-12",
+   "year": 2025,
+   "type": "preprint",
+   "journal": "arXiv",
+   "source_type": "repository",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "https://doi.org/10.48550/arxiv.2512.11793",
+   "url": "https://doi.org/10.48550/arxiv.2512.11793",
+   "is_oa": true,
+   "oa_url": "https://arxiv.org/pdf/2512.11793",
+   "citations": 0,
+   "authors": [
+    {
+     "id": "A5120078011",
+     "name": "Ahmad Shamail"
+    },
+    {
+     "id": "A5041221517",
+     "name": "Claire D. McWhite"
+    }
+   ],
+   "faculty": [
+    "Claire McWhite"
+   ],
+   "has_preprint": false
+  },
+  {
    "id": "W4417138691",
    "title": "CEPR1 Mediates Sucrose\u2010Dependent Inhibition of Lateral Root Growth in Response to Nitrate Availability in Arabidopsis thaliana",
    "date": "2025-12-08",
@@ -2843,156 +2874,6 @@
    ],
    "faculty": [
     "Frans Tax"
-   ],
-   "has_preprint": false
-  },
-  {
-   "id": "W4417116929",
-   "title": "Specialized gas-exchange endothelium of the zebrafish gill",
-   "date": "2025-12-02",
-   "year": 2025,
-   "type": "preprint",
-   "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
-   "source_type": "repository",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "https://doi.org/10.64898/2025.11.30.690480",
-   "url": "https://doi.org/10.64898/2025.11.30.690480",
-   "is_oa": true,
-   "oa_url": "https://doi.org/10.64898/2025.11.30.690480",
-   "citations": 2,
-   "authors": [
-    {
-     "id": "",
-     "name": "Jong S. Park"
-    },
-    {
-     "id": "A5003300672",
-     "name": "Justin Gutkowski"
-    },
-    {
-     "id": "A5031602962",
-     "name": "Daniel Castranova"
-    },
-    {
-     "id": "A5075819506",
-     "name": "Madeleine I. Kenton"
-    },
-    {
-     "id": "A5037763610",
-     "name": "Abhinav Sur"
-    },
-    {
-     "id": "A5120721735",
-     "name": "Celia Martinez-Aceves"
-    },
-    {
-     "id": "",
-     "name": "Minh-Anh Nguyen"
-    },
-    {
-     "id": "",
-     "name": "Christopher Dell"
-    },
-    {
-     "id": "A5064888640",
-     "name": "Gennady Margolin"
-    },
-    {
-     "id": "A5004150482",
-     "name": "James Iben"
-    },
-    {
-     "id": "A5014845998",
-     "name": "Louis Dye"
-    },
-    {
-     "id": "A5009370008",
-     "name": "Melissa R. Mikolaj"
-    },
-    {
-     "id": "A5072252625",
-     "name": "Adam Harned"
-    },
-    {
-     "id": "A5111270901",
-     "name": "Van N. Pham"
-    },
-    {
-     "id": "A5046206826",
-     "name": "Ryan Dale"
-    },
-    {
-     "id": "A5073647023",
-     "name": "Jeffrey A. Farrell"
-    },
-    {
-     "id": "A5016690921",
-     "name": "Kedar Narayan"
-    },
-    {
-     "id": "A5039020080",
-     "name": "Brant M. Weinstein"
-    }
-   ],
-   "faculty": [
-    "Abhinav Sur"
-   ],
-   "has_preprint": false
-  },
-  {
-   "id": "W4416854499",
-   "title": "Transluminal attenuation gradient derived from coronary CT angiography predicts anastomosis occlusion in coronary artery bypass grafts: a retrospective cohort study",
-   "date": "2025-12-01",
-   "year": 2025,
-   "type": "article",
-   "journal": "BMC Medical Imaging",
-   "source_type": "journal",
-   "volume": "26",
-   "issue": "1",
-   "pages": "3-3",
-   "doi": "https://doi.org/10.1186/s12880-025-02063-8",
-   "url": "https://doi.org/10.1186/s12880-025-02063-8",
-   "is_oa": true,
-   "oa_url": "https://doi.org/10.1186/s12880-025-02063-8",
-   "citations": 0,
-   "authors": [
-    {
-     "id": "A5111063171",
-     "name": "Junli Ren"
-    },
-    {
-     "id": "A5029730673",
-     "name": "Jun Li"
-    },
-    {
-     "id": "A5041753886",
-     "name": "Guang Yao"
-    },
-    {
-     "id": "",
-     "name": "Xiaolei Zhang"
-    },
-    {
-     "id": "",
-     "name": "YiYing Hu"
-    },
-    {
-     "id": "A5100320738",
-     "name": "Jiawei Liu"
-    },
-    {
-     "id": "A5102004467",
-     "name": "Jianbo Gao"
-    },
-    {
-     "id": "A5038169864",
-     "name": "Yonggao Zhang"
-    }
-   ],
-   "faculty": [
-    "Guang Yao"
    ],
    "has_preprint": false
   }
