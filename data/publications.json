@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T16:55:29",
- "since": "2025-12-07",
+ "generated": "2026-12-10T15:21:08",
+ "since": "2025-12-10",
  "faculty": [
   "Ross Buchan",
   "Gail Burd",
@@ -66,7 +66,8 @@
    "A5138474539"
   ],
   "Susan Hester": [
-   "A5109261066"
+   "A5109261066",
+   "A5136415087"
   ],
   "Nancy Horton": [
    "A5054751436"
@@ -138,8 +139,8 @@
   "Lisa Elfring": 0,
   "Corin Gray": 0,
   "Ryan Gutenkunst": 2,
-  "Susan Hester": 0,
-  "Nancy Horton": 2,
+  "Susan Hester": 1,
+  "Nancy Horton": 3,
   "Nicole Leitner": 0,
   "Keith Maggert": 2,
   "Claire McWhite": 8,
@@ -154,12 +155,63 @@
   "Daryn Stover": 0,
   "Abhinav Sur": 3,
   "George Sutphin": 2,
-  "Frans Tax": 1,
+  "Frans Tax": 0,
   "Ted Weinert": 0,
-  "Guang Yao": 5
+  "Guang Yao": 1
  },
  "errors": [],
  "publications": [
+  {
+   "id": "W7248829654",
+   "title": "Self-interaction of parvovirus B19 nonstructural protein 1 is required for efficient viral replication",
+   "date": "2026-12-01",
+   "year": 2026,
+   "type": "article",
+   "journal": "Journal of Biological Chemistry",
+   "source_type": "journal",
+   "volume": "",
+   "issue": "",
+   "pages": "113820-113820",
+   "doi": "https://doi.org/10.1016/j.jbc.2026.113820",
+   "url": "https://doi.org/10.1016/j.jbc.2026.113820",
+   "is_oa": true,
+   "oa_url": "https://doi.org/10.1016/j.jbc.2026.113820",
+   "citations": 0,
+   "authors": [
+    {
+     "id": "A5084984836",
+     "name": "Silvia Pavan"
+    },
+    {
+     "id": "A5020585498",
+     "name": "Elisabetta Manaresi"
+    },
+    {
+     "id": "A5054751436",
+     "name": "Nancy C. Horton"
+    },
+    {
+     "id": "A5048858922",
+     "name": "Trinh Xuan Duc"
+    },
+    {
+     "id": "A5055567103",
+     "name": "Ilaria Gasperini"
+    },
+    {
+     "id": "A5024830740",
+     "name": "Giorgio Gallinella"
+    },
+    {
+     "id": "A5083575743",
+     "name": "Gualtiero Alvisi"
+    }
+   ],
+   "faculty": [
+    "Nancy Horton"
+   ],
+   "has_preprint": false
+  },
   {
    "id": "W7239793051",
    "title": "RecQ Helicases Safeguard Ribosomal DNA Stability: Mechanisms and Implications for Genome Maintenance",
@@ -286,53 +338,6 @@
    ],
    "faculty": [
     "Ingmar Riedel-Kruse"
-   ],
-   "has_preprint": false
-  },
-  {
-   "id": "W7234137212",
-   "title": "Phosphorus limitation shifts cellular phosphorus allocation toward polyphosphate by depleting other phosphorus pools in Synechococcus",
-   "date": "2026-11-16",
-   "year": 2026,
-   "type": "article",
-   "journal": "The ISME Journal",
-   "source_type": "journal",
-   "volume": "",
-   "issue": "",
-   "pages": "wrag285",
-   "doi": "https://doi.org/10.1093/ismejo/wrag285",
-   "url": "https://doi.org/10.1093/ismejo/wrag285",
-   "is_oa": true,
-   "oa_url": "https://doi.org/10.1093/ismejo/wrag285",
-   "citations": 0,
-   "authors": [
-    {
-     "id": "A5047051628",
-     "name": "Alba Filella"
-    },
-    {
-     "id": "A5158884378",
-     "name": "Mariona Segura-Noguera"
-    },
-    {
-     "id": "A5057114640",
-     "name": "Adriana Gomez-Buckley"
-    },
-    {
-     "id": "A5046037246",
-     "name": "Paul Carini"
-    },
-    {
-     "id": "A5000455929",
-     "name": "Julia M. Diaz"
-    },
-    {
-     "id": "A5059742751",
-     "name": "Solange Duhamel"
-    }
-   ],
-   "faculty": [
-    "Solange Duhamel"
    ],
    "has_preprint": false
   },
@@ -1378,57 +1383,6 @@
    "has_preprint": false
   },
   {
-   "id": "W7167095407",
-   "title": "Reversible reorientation of the helimagnetic q-director in a cubic chiral magnet by electric-current polarity",
-   "date": "2026-07-01",
-   "year": 2026,
-   "type": "article",
-   "journal": "Communications Materials",
-   "source_type": "journal",
-   "volume": "7",
-   "issue": "1",
-   "pages": "158",
-   "doi": "https://doi.org/10.1038/s43246-026-01211-z",
-   "url": "https://doi.org/10.1038/s43246-026-01211-z",
-   "is_oa": true,
-   "oa_url": "https://www.nature.com/articles/s43246-026-01211-z.pdf",
-   "citations": 1,
-   "authors": [
-    {
-     "id": "A5102542918",
-     "name": "Soju Furuta"
-    },
-    {
-     "id": "A5041753886",
-     "name": "Guang Yao"
-    },
-    {
-     "id": "A5075427947",
-     "name": "Kosuke Karube"
-    },
-    {
-     "id": "A5019525180",
-     "name": "Y. Taguchi"
-    },
-    {
-     "id": "A5054515144",
-     "name": "Wataru Koshibae"
-    },
-    {
-     "id": "A5022210183",
-     "name": "Xiuzhen Yu"
-    },
-    {
-     "id": "A5026360115",
-     "name": "Fumitaka Kagawa"
-    }
-   ],
-   "faculty": [
-    "Guang Yao"
-   ],
-   "has_preprint": false
-  },
-  {
    "id": "W7166464848",
    "title": "PARROT: Phase-Altering Regulatory Rewiring Over Time",
    "date": "2026-06-28",
@@ -1775,41 +1729,6 @@
    "has_preprint": false
   },
   {
-   "id": "W7162806560",
-   "title": "Recent advances in characterizing the immune microenvironment and biomarkers of endometrial carcinoma",
-   "date": "2026-05-29",
-   "year": 2026,
-   "type": "review",
-   "journal": "Frontiers in Immunology",
-   "source_type": "journal",
-   "volume": "17",
-   "issue": "",
-   "pages": "1779211-1779211",
-   "doi": "https://doi.org/10.3389/fimmu.2026.1779211",
-   "url": "https://doi.org/10.3389/fimmu.2026.1779211",
-   "is_oa": true,
-   "oa_url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1779211/pdf",
-   "citations": 0,
-   "authors": [
-    {
-     "id": "A5137364439",
-     "name": "Jianhong Ma"
-    },
-    {
-     "id": "A5041753886",
-     "name": "Guang Yao"
-    },
-    {
-     "id": "A5137374250",
-     "name": "Wei Wang"
-    }
-   ],
-   "faculty": [
-    "Guang Yao"
-   ],
-   "has_preprint": false
-  },
-  {
    "id": "W7162518870",
    "title": "A protein interactome for the last eukaryotic common ancestor illuminates the biochemical basis of modern genetic diseases",
    "date": "2026-05-27",
@@ -2148,6 +2067,45 @@
    "has_preprint": false
   },
   {
+   "id": "W7150025507",
+   "title": "Epistemic agency in introductory biology: a blind-selection study reveals curricular influences on science integration processes",
+   "date": "2026-04-05",
+   "year": 2026,
+   "type": "article",
+   "journal": "International Journal of STEM Education",
+   "source_type": "journal",
+   "volume": "13",
+   "issue": "1",
+   "pages": "22",
+   "doi": "https://doi.org/10.1186/s40594-026-00608-z",
+   "url": "https://doi.org/10.1186/s40594-026-00608-z",
+   "is_oa": true,
+   "oa_url": "https://doi.org/10.1186/s40594-026-00608-z",
+   "citations": 1,
+   "authors": [
+    {
+     "id": "A5132979482",
+     "name": "Shane A. Thomas"
+    },
+    {
+     "id": "A5136415087",
+     "name": "Susan D. Hester"
+    },
+    {
+     "id": "A5132987188",
+     "name": "Shavindi U. Ediriarachchi"
+    },
+    {
+     "id": "A5034474325",
+     "name": "Molly S. Bolger"
+    }
+   ],
+   "faculty": [
+    "Susan Hester"
+   ],
+   "has_preprint": false
+  },
+  {
    "id": "W7140142701",
    "title": "5-Hydroxytryptamine 2B receptor antagonism restores ATP and reduces tubulointerstitial fibrosis in the renal cortices of aged mice",
    "date": "2026-03-23",
@@ -2246,49 +2204,6 @@
    ],
    "faculty": [
     "Solange Duhamel"
-   ],
-   "has_preprint": false
-  },
-  {
-   "id": "W7143346719",
-   "title": "Global, Regional, and National Burden and Trends of Hypertensive Heart Disease Among Women of Childbearing Age from 1992 to 2021",
-   "date": "2026-03-01",
-   "year": 2026,
-   "type": "article",
-   "journal": "International Journal of Women s Health",
-   "source_type": "journal",
-   "volume": "Volume 18",
-   "issue": "",
-   "pages": "1-14",
-   "doi": "https://doi.org/10.2147/ijwh.s588257",
-   "url": "https://doi.org/10.2147/ijwh.s588257",
-   "is_oa": true,
-   "oa_url": "https://www.dovepress.com/article/download/113621",
-   "citations": 0,
-   "authors": [
-    {
-     "id": "A5037450963",
-     "name": "Jinglei Huang"
-    },
-    {
-     "id": "A5122316812",
-     "name": "Wenkai Jiang"
-    },
-    {
-     "id": "A5124209097",
-     "name": "Jiawei Zhai"
-    },
-    {
-     "id": "A5024925624",
-     "name": "Kangting Zhang"
-    },
-    {
-     "id": "A5041753886",
-     "name": "Guang Yao"
-    }
-   ],
-   "faculty": [
-    "Guang Yao"
    ],
    "has_preprint": false
   },
@@ -2673,7 +2588,7 @@
    "url": "https://doi.org/10.1083/jcb.202212064",
    "is_oa": true,
    "oa_url": "https://rupress.org/jcb/article-pdf/225/2/e202212064/2023643/jcb_202212064.pdf",
-   "citations": 7,
+   "citations": 8,
    "authors": [
     {
      "id": "A5065382562",
@@ -2710,37 +2625,49 @@
    "has_preprint": false
   },
   {
-   "id": "W7118184577",
-   "title": "Coronary-pulmonary-bronchial artery fistula at photon-counting CT angiography",
+   "id": "W7234137212",
+   "title": "Phosphorus limitation shifts cellular phosphorus allocation toward polyphosphate by depleting other phosphorus pools in Synechococcus",
    "date": "2026-01-01",
    "year": 2026,
    "type": "article",
-   "journal": "European Heart Journal - Case Reports",
+   "journal": "The ISME Journal",
    "source_type": "journal",
-   "volume": "10",
+   "volume": "20",
    "issue": "1",
-   "pages": "ytaf676-ytaf676",
-   "doi": "https://doi.org/10.1093/ehjcr/ytaf676",
-   "url": "https://doi.org/10.1093/ehjcr/ytaf676",
+   "pages": "wrag285",
+   "doi": "https://doi.org/10.1093/ismejo/wrag285",
+   "url": "https://doi.org/10.1093/ismejo/wrag285",
    "is_oa": true,
-   "oa_url": "https://academic.oup.com/ehjcr/advance-article-pdf/doi/10.1093/ehjcr/ytaf676/66265738/ytaf676.pdf",
+   "oa_url": "https://doi.org/10.1093/ismejo/wrag285",
    "citations": 0,
    "authors": [
     {
-     "id": "A5121955798",
-     "name": "Xiaolei Zhang"
+     "id": "A5047051628",
+     "name": "Alba Filella"
     },
     {
-     "id": "A5041753886",
-     "name": "Guang Yao"
+     "id": "A5158884378",
+     "name": "Mariona Segura-Noguera"
     },
     {
-     "id": "A5038169864",
-     "name": "Yonggao Zhang"
+     "id": "A5057114640",
+     "name": "Adriana Gomez-Buckley"
+    },
+    {
+     "id": "A5046037246",
+     "name": "Paul Carini"
+    },
+    {
+     "id": "A5000455929",
+     "name": "Julia M. Diaz"
+    },
+    {
+     "id": "A5059742751",
+     "name": "Solange Duhamel"
     }
    ],
    "faculty": [
-    "Guang Yao"
+    "Solange Duhamel"
    ],
    "has_preprint": false
   },
@@ -2843,37 +2770,6 @@
    ],
    "faculty": [
     "Claire McWhite"
-   ],
-   "has_preprint": false
-  },
-  {
-   "id": "W4417138691",
-   "title": "CEPR1 Mediates Sucrose\u2010Dependent Inhibition of Lateral Root Growth in Response to Nitrate Availability in Arabidopsis thaliana",
-   "date": "2025-12-08",
-   "year": 2025,
-   "type": "article",
-   "journal": "Development Growth & Differentiation",
-   "source_type": "journal",
-   "volume": "68",
-   "issue": "1",
-   "pages": "e70036-e70036",
-   "doi": "https://doi.org/10.1111/dgd.70036",
-   "url": "https://doi.org/10.1111/dgd.70036",
-   "is_oa": false,
-   "oa_url": "",
-   "citations": 0,
-   "authors": [
-    {
-     "id": "A5037090090",
-     "name": "Saxon H. Honey"
-    },
-    {
-     "id": "A5009035523",
-     "name": "Frans E. Tax"
-    }
-   ],
-   "faculty": [
-    "Frans Tax"
    ],
    "has_preprint": false
   }

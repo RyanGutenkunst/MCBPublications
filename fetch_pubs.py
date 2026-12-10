@@ -262,13 +262,41 @@ def promote_journal_versions(publications, mailto, since=None, verbose=True, on_
     return sorted(out, key=lambda w: (w["date"], w["title"]), reverse=True)
 
 
-def _attribute(record, authorships, owner):
-    """Tag record with every roster member found in authorships."""
+def _affiliated(authorship, keyword):
+    """True if this authorship's institutions or raw affiliation text mention keyword.
+
+    Checks the raw strings too because OpenAlex does not always resolve an
+    affiliation to an institution. An authorship with no affiliation at all
+    fails: for a record that mixes several people, an unlabeled paper is as
+    likely to be someone else's.
+    """
+    keyword = keyword.lower()
+    texts = [i.get("display_name") or "" for i in authorship.get("institutions") or []]
+    texts += authorship.get("raw_affiliation_strings") or []
+    return any(keyword in t.lower() for t in texts)
+
+
+def _attribute(record, authorships, owner, affiliation=None):
+    """Tag record with every roster member found in authorships.
+
+    affiliation maps a roster name to a required keyword (see roster.py); a
+    match on someone's ID without it is skipped. Returns True if any roster ID
+    was found, accepted or not, so the caller can tell a rejected work from one
+    whose author list was truncated.
+    """
+    affiliation = affiliation or {}
+    seen = False
     for authorship in authorships or []:
         author_id = openalex.short_id((authorship.get("author") or {}).get("id"))
         name = owner.get(author_id)
-        if name and name not in record["faculty"]:
+        if not name:
+            continue
+        seen = True
+        if affiliation.get(name) and not _affiliated(authorship, affiliation[name]):
+            continue
+        if name not in record["faculty"]:
             record["faculty"].append(name)
+    return seen
 
 
 def collect(
@@ -289,12 +317,16 @@ def collect(
     # One flat list of every roster ID, plus a reverse map for attribution.
     owner = {}
     all_ids = []
+    affiliation = {p["name"]: p["affiliation"] for p in people if p.get("affiliation")}
     for person in people:
         for author_id in person["ids"]:
             owner[author_id] = person["name"]
             all_ids.append(author_id)
 
     by_work = {}
+    # Works where a roster ID appeared but failed its affiliation check. They
+    # are dropped without the truncated-author-list lookup below.
+    rejected = set()
     per_person_counts = {name: 0 for name in (p["name"] for p in people)}
     errors = []
     requests = [0]
@@ -322,7 +354,8 @@ def collect(
 
             # A batched query returns the union, so work out who it belongs to
             # by looking for roster IDs among the authors.
-            _attribute(record, work.get("authorships"), owner)
+            if _attribute(record, work.get("authorships"), owner, affiliation) and not record["faculty"]:
+                rejected.add(work_id)
     except openalex.RateLimitError:
         # Partial results are worse than none here: the page would silently
         # lose whoever came last, so stop and let the caller report it.
@@ -336,6 +369,11 @@ def collect(
     # A work the query matched but where no roster member was found must have
     # had its author list truncated (list responses stop at 100 authors).
     # Fetch the full list for just those; drop any that still don't match.
+    for work_id in rejected:
+        if not by_work[work_id]["faculty"]:
+            del by_work[work_id]
+    if verbose and rejected:
+        print("  skipped {} work(s) failing an affiliation check".format(len(rejected)))
     unattributed = [r for r in by_work.values() if not r["faculty"]]
     for record in unattributed:
         try:
@@ -346,7 +384,7 @@ def collect(
         except openalex.OpenAlexError as exc:
             errors.append(str(exc))
             authorships = []
-        _attribute(record, authorships, owner)
+        _attribute(record, authorships, owner, affiliation)
         if not record["faculty"]:
             del by_work[record["id"]]
     if verbose and unattributed:

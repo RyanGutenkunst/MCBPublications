@@ -1,8 +1,11 @@
-name,openalex_ids
+name,openalex_ids,affiliation
 # Add one row per faculty member. Lines starting with # are ignored.
 # If OpenAlex has split someone across several author records, list every ID
 # separated by semicolons (as above) and they'll be merged.
 # Look up IDs by searching a name at https://openalex.org
+# affiliation is optional. Set it only for someone whose OpenAlex record has
+# swallowed another researcher's papers: a work then counts for them only if
+# their authorship lists an institution containing that text (e.g. Arizona).
 Ross Buchan,A5021452315
 Gail Burd,A5010637474
 Andrew Capaldi,A5082372066;A5136575930
@@ -13,7 +16,7 @@ Solange Duhamel,A5059742751
 Lisa Elfring,A5078462453
 Corin Gray,A5109636506
 Ryan Gutenkunst,A5056381387;A5138474539
-Susan Hester,A5109261066
+Susan Hester,A5109261066;A5136415087
 Nancy Horton,A5054751436
 Nicole Leitner,A5011035343
 Keith Maggert,A5083613320
@@ -31,4 +34,4 @@ Abhinav Sur,A5037763610
 George Sutphin,A5064932278
 Frans Tax,A5009035523
 Ted Weinert,A5000170362
-Guang Yao,A5103474506;A5041753886
+Guang Yao,A5103474506;A5041753886,Arizona

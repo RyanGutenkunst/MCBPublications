@@ -26,6 +26,20 @@ OpenAlex frequently splits one researcher across several author records
 (different name spellings, ORCID vs. non-ORCID). List every ID for a person in
 one cell, separated by semicolons, and their works get merged.
 
+The opposite also happens: one OpenAlex record can absorb papers by other
+people with the same name. For someone like that, add an optional third
+`affiliation` column:
+
+```csv
+name,openalex_ids,affiliation
+Guang Yao,A5103474506;A5041753886,Arizona
+```
+
+A work then counts for that person only if their author entry on it lists an
+institution, or raw affiliation text, containing that string (case-insensitive).
+Works with no affiliation recorded for them are dropped too, so leave the
+column blank for everyone whose record is clean.
+
 **2. Find the IDs.** Search a name at [openalex.org](https://openalex.org) and
 open the author's page; the ID is the last part of the URL
 (`openalex.org/works?filter=author.id:A5056381387`). Or query the API directly
