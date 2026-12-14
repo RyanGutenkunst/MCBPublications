@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T22:38:01",
- "since": "2025-12-10",
+ "generated": "2026-12-14T22:27:07",
+ "since": "2025-12-14",
  "faculty": [
   "Ross Buchan",
   "Gail Burd",
@@ -141,19 +141,19 @@
   "Ryan Gutenkunst": 2,
   "Susan Hester": 1,
   "Nancy Horton": 3,
-  "Nicole Leitner": 0,
+  "Nicole Leitner": 1,
   "Keith Maggert": 2,
-  "Claire McWhite": 8,
+  "Claire McWhite": 7,
   "Lisa Nagy": 0,
   "Megha Padi": 4,
   "Andrew Paek": 1,
   "Chad Park": 0,
   "Angel Pimentel": 0,
   "Lisa Rezende": 1,
-  "Ingmar Riedel-Kruse": 10,
+  "Ingmar Riedel-Kruse": 9,
   "Joyce Schroeder": 0,
   "Daryn Stover": 0,
-  "Abhinav Sur": 3,
+  "Abhinav Sur": 2,
   "George Sutphin": 2,
   "Frans Tax": 0,
   "Ted Weinert": 0,
@@ -161,6 +161,61 @@
  },
  "errors": [],
  "publications": [
+  {
+   "id": "W7250385402",
+   "title": "Behavioral states are associated with microRNA-driven phenotypic canalization",
+   "date": "2026-12-11",
+   "year": 2026,
+   "type": "preprint",
+   "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "source_type": "repository",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "https://doi.org/10.64898/2026.12.09.770657",
+   "url": "https://doi.org/10.64898/2026.12.09.770657",
+   "is_oa": true,
+   "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/11/2026.12.09.770657.full.pdf",
+   "citations": 0,
+   "authors": [
+    {
+     "id": "A5168360059",
+     "name": "Preston W Simpson"
+    },
+    {
+     "id": "A5069174042",
+     "name": "Amy Kwan"
+    },
+    {
+     "id": "A5002451753",
+     "name": "Eirik S\u00f8vik"
+    },
+    {
+     "id": "A5010490635",
+     "name": "Jacob G. Holland"
+    },
+    {
+     "id": "A5070421551",
+     "name": "Lulu Lai"
+    },
+    {
+     "id": "A5011035343",
+     "name": "Nicole E. Leitner"
+    },
+    {
+     "id": "A5073789094",
+     "name": "Guy Bloch"
+    },
+    {
+     "id": "A5013890263",
+     "name": "Yehuda Ben\u2010Shahar"
+    }
+   ],
+   "faculty": [
+    "Nicole Leitner"
+   ],
+   "has_preprint": false
+  },
   {
    "id": "W7248829654",
    "title": "Self-interaction of parvovirus B19 nonstructural protein 1 is required for efficient viral replication",
@@ -1030,9 +1085,9 @@
    "pages": "1553-1574",
    "doi": "https://doi.org/10.1101/gad.353662.126",
    "url": "https://doi.org/10.1101/gad.353662.126",
-   "is_oa": false,
-   "oa_url": "",
-   "citations": 1,
+   "is_oa": true,
+   "oa_url": "https://doi.org/10.64898/2025.12.17.694935",
+   "citations": 3,
    "authors": [
     {
      "id": "A5037763610",
@@ -1604,15 +1659,15 @@
    "date": "2026-06-04",
    "year": 2026,
    "type": "preprint",
-   "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "journal": "SSRN Electronic Journal",
    "source_type": "repository",
    "volume": "",
    "issue": "",
    "pages": "",
-   "doi": "https://doi.org/10.64898/2026.06.03.729817",
-   "url": "https://doi.org/10.64898/2026.06.03.729817",
+   "doi": "https://doi.org/10.2139/ssrn.6944886",
+   "url": "https://doi.org/10.2139/ssrn.6944886",
    "is_oa": true,
-   "oa_url": "https://doi.org/10.64898/2026.06.03.729817",
+   "oa_url": "https://doi.org/10.2139/ssrn.6944886",
    "citations": 0,
    "authors": [
     {
@@ -1830,7 +1885,7 @@
    "url": "https://doi.org/10.1038/s43247-026-03601-0",
    "is_oa": true,
    "oa_url": "https://www.nature.com/articles/s43247-026-03601-0_reference.pdf",
-   "citations": 6,
+   "citations": 5,
    "authors": [
     {
      "id": "A5040539007",
@@ -2119,7 +2174,7 @@
    "doi": "https://doi.org/10.1016/j.jpet.2026.104321",
    "url": "https://doi.org/10.1016/j.jpet.2026.104321",
    "is_oa": true,
-   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792207/",
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792207/pdf/main.pdf",
    "citations": 1,
    "authors": [
     {
@@ -2520,7 +2575,7 @@
    "doi": "https://doi.org/10.1038/s41416-025-03323-8",
    "url": "https://doi.org/10.1038/s41416-025-03323-8",
    "is_oa": true,
-   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12960840/",
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12960840/pdf/41416_2025_Article_3323.pdf",
    "citations": 4,
    "authors": [
     {
@@ -2668,108 +2723,6 @@
    ],
    "faculty": [
     "Solange Duhamel"
-   ],
-   "has_preprint": false
-  },
-  {
-   "id": "W7116311179",
-   "title": "Developmental regulation of intestinal best4 + cells",
-   "date": "2025-12-19",
-   "year": 2025,
-   "type": "preprint",
-   "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
-   "source_type": "repository",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "https://doi.org/10.64898/2025.12.17.694935",
-   "url": "https://doi.org/10.64898/2025.12.17.694935",
-   "is_oa": true,
-   "oa_url": "https://doi.org/10.64898/2025.12.17.694935",
-   "citations": 2,
-   "authors": [
-    {
-     "id": "A5037763610",
-     "name": "Abhinav Sur"
-    },
-    {
-     "id": "A5035956049",
-     "name": "Ella X. Segal"
-    },
-    {
-     "id": "A5119937506",
-     "name": "Michael P. Nunneley"
-    },
-    {
-     "id": "A5003467686",
-     "name": "Jason W. Sinclair"
-    },
-    {
-     "id": "A5031605507",
-     "name": "Morgan Kathleen Prochaska"
-    },
-    {
-     "id": "A5014845998",
-     "name": "Louis Dye"
-    },
-    {
-     "id": "A5101840580",
-     "name": "Yalan Wu"
-    },
-    {
-     "id": "A5112954447",
-     "name": "Liezhen Fu"
-    },
-    {
-     "id": "A5108127559",
-     "name": "Shi Yun-Bo"
-    },
-    {
-     "id": "A5004150482",
-     "name": "James Iben"
-    },
-    {
-     "id": "A5036824123",
-     "name": "Benjamin Feldman"
-    },
-    {
-     "id": "A5073647023",
-     "name": "Jeffrey A. Farrell"
-    }
-   ],
-   "faculty": [
-    "Abhinav Sur"
-   ],
-   "has_preprint": false
-  },
-  {
-   "id": "W7115593562",
-   "title": "A General Algorithm for Detecting Higher-Order Interactions via Random Sequential Additions",
-   "date": "2025-12-12",
-   "year": 2025,
-   "type": "preprint",
-   "journal": "arXiv",
-   "source_type": "repository",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "https://doi.org/10.48550/arxiv.2512.11793",
-   "url": "https://doi.org/10.48550/arxiv.2512.11793",
-   "is_oa": true,
-   "oa_url": "https://arxiv.org/pdf/2512.11793",
-   "citations": 0,
-   "authors": [
-    {
-     "id": "A5120078011",
-     "name": "Ahmad Shamail"
-    },
-    {
-     "id": "A5041221517",
-     "name": "Claire D. McWhite"
-    }
-   ],
-   "faculty": [
-    "Claire McWhite"
    ],
    "has_preprint": false
   }
